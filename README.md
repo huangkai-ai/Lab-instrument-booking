@@ -1,3 +1,5 @@
+> **Moved.** The booking page now lives at https://huanglab-nano.github.io/Lab-instrument-booking/ (repository HuangLab-Nano/Lab-instrument-booking). This address forwards there.
+
 # Lab instrument booking
 
 A booking page for the Huang Lab's shared instruments. One static page served by
